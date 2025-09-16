@@ -52,6 +52,7 @@ def move_circle():
 while True:
     move_rectangle()
     move_circle()
+
 close_canvas()
 
 
