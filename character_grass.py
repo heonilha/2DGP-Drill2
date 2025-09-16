@@ -39,15 +39,15 @@ def move_rectangle():
         delay(0.01)
 
 def move_circle():
-    angle = -3.14/2
-    while angle < 3*3.14/2:
+    angle = 3.14/2
+    while angle > -3*3.14/2:
         x = 400 + 230 * math.cos(angle)
         y = 320 + 230 * math.sin(angle)
         clear_canvas_now()
         grass.draw_now(400, 30)
         character.draw_now(x, y)
         delay(0.01)
-        angle += 0.05
+        angle -= 0.05
 
 while True:
     move_rectangle()
