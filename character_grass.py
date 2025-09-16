@@ -37,6 +37,7 @@ def move_rectangle():
         grass.draw_now(400, 30)
         character.draw_now(x, y)
         delay(0.01)
+
 def move_circle():
     angle = -3.14/2
     while angle < 3*3.14/2:
